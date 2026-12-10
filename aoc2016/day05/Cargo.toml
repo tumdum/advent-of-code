@@ -1,0 +1,8 @@
+[package]
+name = "day5"
+version = "0.1.0"
+authors = ["Klak Tomasz <tomasz.klak@nokia.com>"]
+
+[dependencies]
+rust-crypto = "^0.2"
+rustc-serialize = "0.3"

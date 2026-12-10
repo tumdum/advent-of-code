@@ -1,0 +1,8 @@
+[package]
+name = "day4"
+version = "0.1.0"
+authors = ["Klak Tomasz <tomasz.klak@nokia.com>"]
+
+[dependencies]
+regex = "0.1"
+lazy_static = "0.2"
