@@ -69,7 +69,7 @@ fn main() {
         &aoc24::day22::solve,
         &aoc24::day23::solve,
         &aoc24::day24::solve,
-        // &aoc24::day25::solve,
+        &aoc24::day25::solve,
     ];
 
     let mut running_sum_compute = Duration::from_secs(0);
